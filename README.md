@@ -1,8 +1,8 @@
 # 2027 行政实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的行政方向的实习岗位，共 90 个，每天自动更新。
+最近 30 天企业官网新发布的行政方向的实习岗位，共 91 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_admin_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,20 +50,22 @@
 
 ## 目录
 
-- [行政专员/助理](#行政专员助理)（55）
+- [行政专员/助理](#行政专员助理)（56）
 - [文员](#文员)（16）
 - [企业党建](#企业党建)（5）
 - [项目专员/助理](#项目专员助理)（3）
 - [前台](#前台)（2）
 - [经理助理](#经理助理)（2）
-- [档案管理](#档案管理)（2）
 - [后勤](#后勤)（1）
-- [其他](#其他)（4）
+- [档案管理](#档案管理)（1）
+- [其他](#其他)（5）
 
 ## 行政专员/助理
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| Shunde Marriott Hotel | 财务部实习生 | 佛山 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215906.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 网易 | 行政实习生 | 杭州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216378.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 浙江泰隆商业银行 | 综合岗实习生(J12955) | 苏州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213515.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 世界旅游城市联合会 | 行政实习岗 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 作业帮 | 业务支持实习生（D111847） | — | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212612.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
@@ -118,7 +120,6 @@
 | 劲牌 | 行政经理（太原） | 太原 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163073.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 劲牌 | 行政经理（北京） | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163074.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 民生人寿保险 | 行政类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中国太平 | 娄底中心支公司-实习生 | 娄底 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157846.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 
 ## 文员
 
@@ -173,23 +174,23 @@
 | 希尔顿 | 实习生 - 总经理办公室 | 杭州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193083.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E7%BB%8F%E7%90%86%E5%8A%A9%E7%90%86) |
 | 斯堪尼亚 | Procurement Intern | 南通 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175873.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E7%BB%8F%E7%90%86%E5%8A%A9%E7%90%86) |
 
-## 档案管理
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 云南省贵金属新材料控股集团 | 实习生 | 昆明 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1196048.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86) |
-| 渤海财产保险 | 总公司党委办公室实习生 | 天津 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166758.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86) |
-
 ## 后勤
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | Lam Research | Field Engineering Intern 1 | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207049.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E5%90%8E%E5%8B%A4) |
 
+## 档案管理
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 渤海财产保险 | 总公司党委办公室实习生 | 天津 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166758.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86) |
+
 ## 其他
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| HITACHI ENERGY CHONGQING TRANSFORMER COMPANY LTD. | IKC trainee | 重庆 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1216590.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other) |
 | 晶科集团 | 综合专员 | 西宁 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other) |
 | 中兴通讯 | 200303-物业拓展部-行政管理经理（实习生）-上海 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197734.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other) |
 | 阳光保险 | 综合管理部实习生岗(J22579) | 洛阳 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other) |
