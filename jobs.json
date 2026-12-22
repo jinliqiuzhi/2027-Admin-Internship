@@ -1,7 +1,216 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218397,
+      "title": "清远中支-个险本部 实习生",
+      "company": "中国太平",
+      "brand": "中国太平",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=c250496f-1a19-4475-96a5-80b6921db2ee",
+      "status": "open",
+      "cities": [
+        "清远"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "清远"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "在读学生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中文写作与口头表达能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-21T06:33:40",
+      "first_seen_at": "2026-12-21T20:17:38.973089",
+      "last_seen_at": "2026-12-21T20:18:20.735766"
+    },
+    {
+      "id": 1217800,
+      "title": "行政办公室实习生",
+      "company": "国药控股宁夏有限公司",
+      "brand": "国药控股宁夏",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2XEQTF3PwBoX1NUAXz1nk1lu.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232383523367946384",
+      "status": "open",
+      "cities": [
+        "银川"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "宁夏",
+          "city": "银川"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "行政专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "行政管理"
+      ],
+      "graduation_requirement": "本科及以上在读学生，行政管理等相关专业优先，每周可保证5天及以上出勤，能连续实习3个月以上。",
+      "major_requirement": "行政管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 80,
+      "salary_max": 100,
+      "skills": [
+        "办公软件（Word、Excel、PPT）",
+        "文字撰写",
+        "信息整理能力"
+      ],
+      "posted_at": "2026-12-21T03:22:28",
+      "first_seen_at": "2026-12-21T19:25:26.327494",
+      "last_seen_at": "2026-12-21T19:26:21.036243"
+    },
+    {
+      "id": 1217717,
+      "title": "行政办公室实习生",
+      "company": "国药控股宁夏有限公司",
+      "brand": "国药控股宁夏",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2XEQTF3PwBoX1NUAXz1nk1lu.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232383523367946384",
+      "status": "open",
+      "cities": [
+        "银川"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "宁夏",
+          "city": "银川"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "行政专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "行政管理"
+      ],
+      "graduation_requirement": "本科及以上在读学生，行政管理等相关专业优先，每周可保证5天及以上出勤，能连续实习3个月以上。",
+      "major_requirement": "行政管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 80,
+      "salary_max": 100,
+      "skills": [
+        "办公软件（Word、Excel、PPT）",
+        "文字撰写与信息整理能力"
+      ],
+      "posted_at": "2026-12-21T03:22:28",
+      "first_seen_at": "2026-12-21T19:22:13.979718",
+      "last_seen_at": "2026-12-21T19:23:13.092807"
+    },
+    {
+      "id": 1217360,
+      "title": "工程支持实习生-上海",
+      "company": "霸王茶姬",
+      "brand": "霸王茶姬",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FUkxQ3ro8qiXojCaNYElV.ico",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://chagee.jobs.feishu.cn/campus/position/7721631280534128906/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "行政专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "工程管理",
+        "行政管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "本科及以上学历，工程管理、供应链管理、行政管理等相关专业优先，在校生；",
+      "major_requirement": "工程管理、供应链管理、行政管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T21:55:28.519000",
+      "first_seen_at": "2026-12-21T19:07:16.005524",
+      "last_seen_at": "2026-12-21T19:08:28.577411"
+    },
     {
       "id": 1217156,
       "title": "实习生（档案整理）(J31779)",
@@ -51,7 +260,7 @@
       ],
       "posted_at": "2026-12-20T08:52:32",
       "first_seen_at": "2026-12-20T20:22:27.311759",
-      "last_seen_at": "2026-12-20T20:23:15.026700"
+      "last_seen_at": "2026-12-21T20:25:52.812164"
     },
     {
       "id": 1216590,
@@ -107,57 +316,7 @@
       ],
       "posted_at": "2026-12-18T17:04:35.229818",
       "first_seen_at": "2026-12-18T21:27:02.145779",
-      "last_seen_at": "2026-12-20T21:30:31.866247"
-    },
-    {
-      "id": 1216933,
-      "title": "党建实习生",
-      "company": "五矿创新投资有限公司",
-      "brand": "五矿创新投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231979410868144273",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "企业党建",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 100,
-      "salary_max": 170,
-      "skills": [
-        "基础公文写作能力",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-18T08:28:24",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T21:36:26.320038"
     },
     {
       "id": 1215906,
@@ -211,7 +370,7 @@
       ],
       "posted_at": "2026-12-18T01:22:03",
       "first_seen_at": "2026-12-18T20:05:03.440288",
-      "last_seen_at": "2026-12-20T21:18:57.069379"
+      "last_seen_at": "2026-12-21T20:09:55.502667"
     },
     {
       "id": 1216378,
@@ -266,7 +425,7 @@
       ],
       "posted_at": "2026-12-17T19:35:01",
       "first_seen_at": "2026-12-18T21:02:23.998008",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1214897,
@@ -328,7 +487,7 @@
       ],
       "posted_at": "2026-12-17T12:04:57",
       "first_seen_at": "2026-12-17T21:42:45.304125",
-      "last_seen_at": "2026-12-20T21:59:13.222610"
+      "last_seen_at": "2026-12-21T22:00:40.584959"
     },
     {
       "id": 1213515,
@@ -384,14 +543,14 @@
       ],
       "posted_at": "2026-12-17T05:40:15",
       "first_seen_at": "2026-12-17T19:18:13.491279",
-      "last_seen_at": "2026-12-20T19:19:09.550404"
+      "last_seen_at": "2026-12-21T19:19:21.602497"
     },
     {
       "id": 1212156,
       "title": "行政实习岗",
       "company": "世界旅游城市联合会",
       "brand": "世界旅游城市联合会",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2MtKAE4yUGYk1GmQvx1LaN5r.jpg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rlu4MDP0qf33FsPmdYb8g.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231689821809018134",
       "status": "open",
@@ -437,7 +596,7 @@
       ],
       "posted_at": "2026-12-16T08:31:22",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1211909,
@@ -488,7 +647,7 @@
       ],
       "posted_at": "2026-12-16T08:31:08",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-20T21:18:57.069379"
+      "last_seen_at": "2026-12-21T20:09:55.502667"
     },
     {
       "id": 1211662,
@@ -537,7 +696,7 @@
       "skills": [],
       "posted_at": "2026-12-16T07:32:52",
       "first_seen_at": "2026-12-16T19:45:00.022420",
-      "last_seen_at": "2026-12-20T20:36:49.580277"
+      "last_seen_at": "2026-12-21T19:45:07.812189"
     },
     {
       "id": 1212612,
@@ -580,7 +739,7 @@
       ],
       "posted_at": "2026-12-16T02:06:08",
       "first_seen_at": "2026-12-16T20:58:20.865864",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1211556,
@@ -634,7 +793,7 @@
       ],
       "posted_at": "2026-12-15T18:41:13.705000",
       "first_seen_at": "2026-12-16T19:29:20.989648",
-      "last_seen_at": "2026-12-20T19:28:50.914160"
+      "last_seen_at": "2026-12-21T19:31:33.292240"
     },
     {
       "id": 1211695,
@@ -688,7 +847,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:48:59.578579",
-      "last_seen_at": "2026-12-20T21:24:23.278178"
+      "last_seen_at": "2026-12-21T20:44:42.558386"
     },
     {
       "id": 1210400,
@@ -753,7 +912,7 @@
       ],
       "posted_at": "2026-12-15T06:53:43",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1209587,
@@ -807,7 +966,7 @@
       ],
       "posted_at": "2026-12-15T06:36:39",
       "first_seen_at": "2026-12-15T19:51:20.405082",
-      "last_seen_at": "2026-12-20T20:42:18.054414"
+      "last_seen_at": "2026-12-21T19:49:08.136545"
     },
     {
       "id": 1208065,
@@ -860,7 +1019,7 @@
       ],
       "posted_at": "2026-12-14T17:05:21.993507",
       "first_seen_at": "2026-12-14T21:20:28.843324",
-      "last_seen_at": "2026-12-20T21:30:31.866247"
+      "last_seen_at": "2026-12-21T21:36:26.320038"
     },
     {
       "id": 1206823,
@@ -912,7 +1071,7 @@
       ],
       "posted_at": "2026-12-14T08:29:01",
       "first_seen_at": "2026-12-14T19:24:09.464210",
-      "last_seen_at": "2026-12-20T19:25:15.606776"
+      "last_seen_at": "2026-12-21T19:25:26.327494"
     },
     {
       "id": 1206686,
@@ -964,7 +1123,7 @@
       ],
       "posted_at": "2026-12-14T08:29:01",
       "first_seen_at": "2026-12-14T19:21:49.279348",
-      "last_seen_at": "2026-12-20T19:21:33.004519"
+      "last_seen_at": "2026-12-21T19:22:13.979718"
     },
     {
       "id": 1207049,
@@ -1014,7 +1173,7 @@
       "skills": [],
       "posted_at": "2026-12-13T21:51:42",
       "first_seen_at": "2026-12-14T19:48:19.575041",
-      "last_seen_at": "2026-12-20T19:14:23.288485"
+      "last_seen_at": "2026-12-21T19:42:31.803860"
     },
     {
       "id": 1207932,
@@ -1064,7 +1223,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1207148,
@@ -1113,7 +1272,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:57:15.068400",
-      "last_seen_at": "2026-12-20T19:28:56.273439"
+      "last_seen_at": "2026-12-21T21:02:24.772448"
     },
     {
       "id": 1205248,
@@ -1169,7 +1328,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1204174,
@@ -1224,7 +1383,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:26:06.096027",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1203704,
@@ -1280,7 +1439,7 @@
       ],
       "posted_at": "2026-12-10T10:24:35",
       "first_seen_at": "2026-12-11T15:42:57.548169",
-      "last_seen_at": "2026-12-20T20:20:48.775921"
+      "last_seen_at": "2026-12-21T20:24:23.028047"
     },
     {
       "id": 1203667,
@@ -1346,7 +1505,7 @@
       ],
       "posted_at": "2026-12-10T08:52:22",
       "first_seen_at": "2026-12-11T14:45:57.846244",
-      "last_seen_at": "2026-12-20T20:15:01.670221"
+      "last_seen_at": "2026-12-21T20:18:16.771138"
     },
     {
       "id": 1203668,
@@ -1409,104 +1568,7 @@
       ],
       "posted_at": "2026-12-10T08:43:27",
       "first_seen_at": "2026-12-11T14:45:57.846244",
-      "last_seen_at": "2026-12-20T20:15:01.670221"
-    },
-    {
-      "id": 1216991,
-      "title": "外包-行政前台实习生",
-      "company": "北京南涧企业管理有限公司",
-      "brand": "北京南涧企业管理",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230813974814262411",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "前台",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 3000,
-      "salary_max": 3300,
-      "skills": [
-        "办公软件操作能力",
-        "常用办公工具"
-      ],
-      "posted_at": "2026-12-10T07:30:25",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216995,
-      "title": "外包-会议服务实习生",
-      "company": "北京南涧企业管理有限公司",
-      "brand": "北京南涧企业管理",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230813307349505040",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2800,
-      "salary_max": 3000,
-      "skills": [],
-      "posted_at": "2026-12-10T07:24:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:18:16.771138"
     },
     {
       "id": 1203640,
@@ -1561,7 +1623,7 @@
       ],
       "posted_at": "2026-12-10T02:46:35",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1202695,
@@ -1615,7 +1677,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:55:20.656532",
-      "last_seen_at": "2026-12-20T20:48:41.398744"
+      "last_seen_at": "2026-12-21T20:26:54.171322"
     },
     {
       "id": 1202195,
@@ -1674,7 +1736,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:01:52.037963",
-      "last_seen_at": "2026-12-20T20:28:49.887310"
+      "last_seen_at": "2026-12-21T19:53:00.041103"
     },
     {
       "id": 1200036,
@@ -1729,7 +1791,7 @@
       ],
       "posted_at": "2026-12-09T08:58:05",
       "first_seen_at": "2026-12-09T20:16:22.140682",
-      "last_seen_at": "2026-12-20T22:36:47.071380"
+      "last_seen_at": "2026-12-21T22:38:22.356172"
     },
     {
       "id": 1201237,
@@ -1783,7 +1845,7 @@
       ],
       "posted_at": "2026-12-09T08:43:37",
       "first_seen_at": "2026-12-09T21:43:56.941275",
-      "last_seen_at": "2026-12-20T21:26:42.017475"
+      "last_seen_at": "2026-12-21T21:30:48.574917"
     },
     {
       "id": 1201283,
@@ -1841,7 +1903,7 @@
       ],
       "posted_at": "2026-12-09T02:47:56",
       "first_seen_at": "2026-12-09T21:50:06.812354",
-      "last_seen_at": "2026-12-20T22:57:13.853323"
+      "last_seen_at": "2026-12-21T20:48:39.765595"
     },
     {
       "id": 1197527,
@@ -1894,7 +1956,7 @@
       ],
       "posted_at": "2026-12-08T17:04:07.647767",
       "first_seen_at": "2026-12-08T19:57:54.999300",
-      "last_seen_at": "2026-12-20T21:30:31.866247"
+      "last_seen_at": "2026-12-21T21:36:26.320038"
     },
     {
       "id": 1205352,
@@ -1947,66 +2009,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1199378,
-      "title": "综合管理实习生",
-      "company": "云南锡铟实验室有限公司",
-      "brand": "云南锡铟实验室",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=230657108448645956",
-      "status": "open",
-      "cities": [
-        "昆明"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "云南",
-          "city": "昆明"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "文员",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "文学",
-        "新闻学",
-        "管理科学与工程类"
-      ],
-      "graduation_requirement": "硕士及以上在校学生",
-      "major_requirement": "硕士及以上在校学生，文秘、新闻学、中文、管理类等相关专业，中共党员优先",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Word、Excel、PowerPoint等办公软件",
-        "普通话标准",
-        "沟通",
-        "语言表达能力"
-      ],
-      "posted_at": "2026-12-08T16:00:00",
-      "first_seen_at": "2026-12-09T19:32:10.026854",
-      "last_seen_at": "2026-12-20T19:22:56.186279"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1197734,
@@ -2056,7 +2059,7 @@
       "skills": [],
       "posted_at": "2026-12-08T11:56:33",
       "first_seen_at": "2026-12-08T20:16:08.099916",
-      "last_seen_at": "2026-12-21T00:17:23.976191"
+      "last_seen_at": "2026-12-21T21:27:11.783086"
     },
     {
       "id": 1199521,
@@ -2100,14 +2103,14 @@
       ],
       "posted_at": "2026-12-08T11:20:02",
       "first_seen_at": "2026-12-09T19:36:59.696790",
-      "last_seen_at": "2026-12-20T19:26:40.913741"
+      "last_seen_at": "2026-12-21T19:27:08.055185"
     },
     {
       "id": 1199171,
       "title": "行政实习生",
       "company": "DolphinDB",
       "brand": "DolphinDB",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sOiM036kLq931P9Yk3DYlxU.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2154,14 +2157,14 @@
       ],
       "posted_at": "2026-12-08T10:28:25",
       "first_seen_at": "2026-12-09T19:26:08.054859",
-      "last_seen_at": "2026-12-20T19:57:55.041912"
+      "last_seen_at": "2026-12-21T19:23:44.074629"
     },
     {
       "id": 1196536,
       "title": "财富管理部实习生（综合运营方向）",
       "company": "东亚前海证券有限责任公司",
       "brand": "东亚前海证券",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/N9zEozpqvW2SfJUR4eUjwy.png",
       "company_tags": [
         "foreign"
       ],
@@ -2215,7 +2218,7 @@
       ],
       "posted_at": "2026-12-08T08:40:34",
       "first_seen_at": "2026-12-08T19:09:21.463488",
-      "last_seen_at": "2026-12-20T19:10:10.918842"
+      "last_seen_at": "2026-12-21T19:28:21.997805"
     },
     {
       "id": 1197788,
@@ -2270,7 +2273,7 @@
       ],
       "posted_at": "2026-12-07T18:19:17",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-20T21:12:23.554527"
+      "last_seen_at": "2026-12-21T20:51:18.759543"
     },
     {
       "id": 1197580,
@@ -2320,7 +2323,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:40:55.700762",
-      "last_seen_at": "2026-12-20T19:19:06.283931"
+      "last_seen_at": "2026-12-21T19:19:11.586125"
     },
     {
       "id": 1195708,
@@ -2371,7 +2374,7 @@
       ],
       "posted_at": "2026-12-07T09:26:01",
       "first_seen_at": "2026-12-07T20:52:59.634878",
-      "last_seen_at": "2026-12-20T19:57:26.656160"
+      "last_seen_at": "2026-12-21T19:59:32.127890"
     },
     {
       "id": 1195534,
@@ -2430,7 +2433,7 @@
       ],
       "posted_at": "2026-12-07T07:59:10",
       "first_seen_at": "2026-12-07T20:37:20.018834",
-      "last_seen_at": "2026-12-20T19:57:58.463269"
+      "last_seen_at": "2026-12-21T19:23:47.770495"
     },
     {
       "id": 1195453,
@@ -2483,7 +2486,7 @@
       ],
       "posted_at": "2026-12-07T03:44:47",
       "first_seen_at": "2026-12-07T20:25:20.027613",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1194295,
@@ -2533,7 +2536,7 @@
       "skills": [],
       "posted_at": "2026-12-07T03:10:04",
       "first_seen_at": "2026-12-07T19:05:08.964700",
-      "last_seen_at": "2026-12-20T19:05:02.280522"
+      "last_seen_at": "2026-12-21T19:05:09.100501"
     },
     {
       "id": 1194867,
@@ -2588,62 +2591,7 @@
       ],
       "posted_at": "2026-12-07T02:25:34",
       "first_seen_at": "2026-12-07T19:34:43.679219",
-      "last_seen_at": "2026-12-20T19:24:58.711474"
-    },
-    {
-      "id": 1196235,
-      "title": "商务助理实习生",
-      "company": "网易",
-      "brand": "网易",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80334",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "文员",
-      "education_min": "none",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "法学"
-      ],
-      "graduation_requirement": "在校生，专业不限，财务/法学相关优先。",
-      "major_requirement": "在校生，专业不限，财务/法学相关优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office",
-        "数据核对能力"
-      ],
-      "posted_at": "2026-12-06T18:11:22",
-      "first_seen_at": "2026-12-07T21:15:58.250482",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T19:25:09.211939"
     },
     {
       "id": 1194107,
@@ -2703,7 +2651,7 @@
       ],
       "posted_at": "2026-12-05T16:00:00",
       "first_seen_at": "2026-12-06T21:31:18.416137",
-      "last_seen_at": "2026-12-20T21:12:24.201819"
+      "last_seen_at": "2026-12-21T20:29:11.364631"
     },
     {
       "id": 1193293,
@@ -2753,7 +2701,7 @@
       ],
       "posted_at": "2026-12-04T03:08:23",
       "first_seen_at": "2026-12-04T21:10:31.861324",
-      "last_seen_at": "2026-12-20T21:46:22.272244"
+      "last_seen_at": "2026-12-21T21:50:45.211964"
     },
     {
       "id": 1191771,
@@ -2806,7 +2754,7 @@
       "skills": [],
       "posted_at": "2026-12-04T02:56:10",
       "first_seen_at": "2026-12-04T19:07:15.817822",
-      "last_seen_at": "2026-12-20T19:09:24.129945"
+      "last_seen_at": "2026-12-21T19:09:40.724661"
     },
     {
       "id": 1193083,
@@ -2858,7 +2806,7 @@
       ],
       "posted_at": "2026-12-04T02:40:01",
       "first_seen_at": "2026-12-04T20:46:41.042996",
-      "last_seen_at": "2026-12-20T21:26:42.017475"
+      "last_seen_at": "2026-12-21T21:30:48.574917"
     },
     {
       "id": 1192039,
@@ -2909,7 +2857,7 @@
       ],
       "posted_at": "2026-12-04T00:00:00",
       "first_seen_at": "2026-12-04T19:26:12.327774",
-      "last_seen_at": "2026-12-20T19:19:28.534120"
+      "last_seen_at": "2026-12-21T19:19:36.614519"
     },
     {
       "id": 1192683,
@@ -2967,7 +2915,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1192155,
@@ -3020,7 +2968,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:32:33.037336",
-      "last_seen_at": "2026-12-20T19:25:15.606776"
+      "last_seen_at": "2026-12-21T19:25:26.327494"
     },
     {
       "id": 1192114,
@@ -3073,14 +3021,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:29:28.440165",
-      "last_seen_at": "2026-12-20T19:21:33.004519"
+      "last_seen_at": "2026-12-21T19:22:13.979718"
     },
     {
       "id": 1186334,
       "title": "【华创建投】办公室/人力部实习生",
       "company": "中国华润有限",
       "brand": "华润",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
       "company_tags": [
         "listed"
       ],
@@ -3123,7 +3071,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:16:49",
       "first_seen_at": "2026-12-03T16:44:01.815120",
-      "last_seen_at": "2026-12-20T19:14:57.472306"
+      "last_seen_at": "2026-12-21T19:13:30.446650"
     },
     {
       "id": 1187272,
@@ -3170,7 +3118,7 @@
       ],
       "posted_at": "2026-12-03T01:36:09",
       "first_seen_at": "2026-12-03T17:28:00.290238",
-      "last_seen_at": "2026-12-20T20:45:07.792170"
+      "last_seen_at": "2026-12-21T20:49:16.793493"
     },
     {
       "id": 1185655,
@@ -3226,7 +3174,7 @@
       ],
       "posted_at": "2026-12-03T00:57:06.200000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1186125,
@@ -3281,7 +3229,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:14.692047",
-      "last_seen_at": "2026-12-20T19:25:15.606776"
+      "last_seen_at": "2026-12-21T19:25:26.327494"
     },
     {
       "id": 1185940,
@@ -3336,7 +3284,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:32:26.083310",
-      "last_seen_at": "2026-12-20T19:21:33.004519"
+      "last_seen_at": "2026-12-21T19:22:13.979718"
     },
     {
       "id": 1187066,
@@ -3392,7 +3340,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:17:36.821503",
-      "last_seen_at": "2026-12-20T20:18:50.974545"
+      "last_seen_at": "2026-12-21T19:49:01.865795"
     },
     {
       "id": 1191567,
@@ -3450,7 +3398,7 @@
       ],
       "posted_at": "2026-12-01T05:26:31",
       "first_seen_at": "2026-12-03T20:01:42.463053",
-      "last_seen_at": "2026-12-20T22:30:24.665463"
+      "last_seen_at": "2026-12-21T22:30:22.993222"
     },
     {
       "id": 1185971,
@@ -3511,7 +3459,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1183265,
@@ -3564,14 +3512,14 @@
       ],
       "posted_at": "2026-11-30T11:41:49",
       "first_seen_at": "2026-11-30T21:46:32.282722",
-      "last_seen_at": "2026-12-20T20:47:41.911706"
+      "last_seen_at": "2026-12-21T19:52:10.424988"
     },
     {
       "id": 1178282,
       "title": "消防科技服务部报告组实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/5663cda0-3e60-44c5-95d7-4ea887cb7677",
       "status": "open",
@@ -3615,14 +3563,14 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1178234,
       "title": "职能助理实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/6950cfa7-3bf5-4d8c-bc34-9c206dafedc1",
       "status": "open",
@@ -3664,7 +3612,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1175873,
@@ -3715,7 +3663,7 @@
       ],
       "posted_at": "2026-11-26T13:52:41",
       "first_seen_at": "2026-11-26T21:38:23.431067",
-      "last_seen_at": "2026-12-20T22:16:25.481196"
+      "last_seen_at": "2026-12-21T20:35:31.127405"
     },
     {
       "id": 1172677,
@@ -3724,7 +3672,6 @@
       "brand": "国投智能信息科技",
       "company_logo_url": null,
       "company_tags": [
-        "unicorn",
         "listed"
       ],
       "url": "https://www.iguopin.com/job/detail?id=228635808976867042",
@@ -3772,7 +3719,7 @@
       ],
       "posted_at": "2026-11-25T14:00:00",
       "first_seen_at": "2026-11-25T21:16:33.391091",
-      "last_seen_at": "2026-12-20T19:16:59.951577"
+      "last_seen_at": "2026-12-21T19:17:06.694809"
     },
     {
       "id": 1172249,
@@ -3827,7 +3774,7 @@
       ],
       "posted_at": "2026-11-25T14:00:00",
       "first_seen_at": "2026-11-25T20:34:14.215624",
-      "last_seen_at": "2026-12-20T19:18:59.331311"
+      "last_seen_at": "2026-12-21T19:19:05.644623"
     },
     {
       "id": 1170178,
@@ -3876,180 +3823,7 @@
       "skills": [],
       "posted_at": "2026-11-25T11:43:58",
       "first_seen_at": "2026-11-25T19:00:17.248059",
-      "last_seen_at": "2026-12-20T21:18:57.069379"
-    },
-    {
-      "id": 1173034,
-      "title": "达美乐中国总部-CA部门-实习生",
-      "company": "达美乐中国总部",
-      "brand": "达美乐中国总部",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/apply/dominos/7133#/job/632a031d-dcf0-4ecf-ae92-f6e5a03212f3",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "金融学",
-        "法学",
-        "新闻学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上，新闻学、法学、金融学、公共管理学专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "公文写作",
-        "沟通能力",
-        "Office等办公软件"
-      ],
-      "posted_at": "2026-11-25T10:59:29",
-      "first_seen_at": "2026-11-25T21:39:54.240415",
-      "last_seen_at": "2026-12-21T00:00:26.483854"
-    },
-    {
-      "id": 1173033,
-      "title": "达美乐中国总部-CA部门-实习生",
-      "company": "达美乐中国",
-      "brand": "达美乐中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/dominos/7133#/job/632a031d-dcf0-4ecf-ae92-f6e5a03212f3",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "金融学",
-        "法学类",
-        "法学",
-        "新闻学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上，新闻学、法学、金融学、公共管理学专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "公文写作",
-        "沟通能力",
-        "Office等办公软件"
-      ],
-      "posted_at": "2026-11-25T10:59:29",
-      "first_seen_at": "2026-11-25T21:39:53.966919",
-      "last_seen_at": "2026-12-21T00:00:21.310824"
-    },
-    {
-      "id": 1173030,
-      "title": "达美乐中国总部-CA部门-实习生",
-      "company": "达美乐中国",
-      "brand": "达美乐中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/dominos/7133#/job/632a031d-dcf0-4ecf-ae92-f6e5a03212f3",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "金融学",
-        "法学",
-        "新闻学",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上，新闻学、法学、金融学、公共管理学专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "公文写作",
-        "沟通能力",
-        "Office等办公软件"
-      ],
-      "posted_at": "2026-11-25T10:59:29",
-      "first_seen_at": "2026-11-25T21:39:51.927469",
-      "last_seen_at": "2026-12-20T23:41:31.605803"
+      "last_seen_at": "2026-12-21T20:09:55.502667"
     },
     {
       "id": 1166758,
@@ -4098,7 +3872,7 @@
       ],
       "posted_at": "2026-11-24T10:43:15",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1165958,
@@ -4151,7 +3925,7 @@
       ],
       "posted_at": "2026-11-23T17:31:36",
       "first_seen_at": "2026-11-23T21:53:43.112086",
-      "last_seen_at": "2026-12-20T23:44:21.863793"
+      "last_seen_at": "2026-12-21T21:05:13.376455"
     },
     {
       "id": 1165959,
@@ -4203,7 +3977,7 @@
       ],
       "posted_at": "2026-11-23T17:24:33",
       "first_seen_at": "2026-11-23T21:53:43.112086",
-      "last_seen_at": "2026-12-20T23:44:21.863793"
+      "last_seen_at": "2026-12-21T21:05:13.376455"
     },
     {
       "id": 1166081,
@@ -4252,7 +4026,7 @@
       "skills": [],
       "posted_at": "2026-11-23T16:45:45",
       "first_seen_at": "2026-11-23T22:02:37.422174",
-      "last_seen_at": "2026-12-21T00:00:26.483854"
+      "last_seen_at": "2026-12-21T21:13:10.685922"
     },
     {
       "id": 1166078,
@@ -4301,7 +4075,7 @@
       "skills": [],
       "posted_at": "2026-11-23T16:45:45",
       "first_seen_at": "2026-11-23T22:02:34.997732",
-      "last_seen_at": "2026-12-21T00:00:21.310824"
+      "last_seen_at": "2026-12-21T21:11:16.369510"
     },
     {
       "id": 1166075,
@@ -4350,7 +4124,7 @@
       "skills": [],
       "posted_at": "2026-11-23T16:45:45",
       "first_seen_at": "2026-11-23T22:02:34.368705",
-      "last_seen_at": "2026-12-21T00:04:06.745452"
+      "last_seen_at": "2026-12-21T21:16:57.380203"
     },
     {
       "id": 1166072,
@@ -4399,7 +4173,56 @@
       "skills": [],
       "posted_at": "2026-11-23T16:45:45",
       "first_seen_at": "2026-11-23T22:02:31.751353",
-      "last_seen_at": "2026-12-20T23:42:03.090194"
+      "last_seen_at": "2026-12-21T21:06:40.519243"
+    },
+    {
+      "id": 1166069,
+      "title": "工程部实习生202611",
+      "company": "达美乐中国",
+      "brand": "达美乐中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/dominos/7133#/job/08b3df4c-cc46-4ec0-9fc5-aa99477cecba",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "行政专员/助理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T16:45:45",
+      "first_seen_at": "2026-11-23T22:02:31.617271",
+      "last_seen_at": "2026-12-21T21:06:33.194982"
     },
     {
       "id": 1166049,
@@ -4448,14 +4271,14 @@
       "skills": [],
       "posted_at": "2026-11-23T16:45:45",
       "first_seen_at": "2026-11-23T22:01:31.152746",
-      "last_seen_at": "2026-12-20T19:36:33.158426"
+      "last_seen_at": "2026-12-21T19:18:59.509536"
     },
     {
       "id": 1166344,
       "title": "销售实习生（北京）-5445(J12511)",
       "company": "360",
       "brand": "360",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12Q7BY3CfjIe4DLTur2ZRmoQ.ico",
       "company_tags": [
         "internet",
         "listed"
@@ -4513,7 +4336,7 @@
       ],
       "posted_at": "2026-11-23T16:15:21",
       "first_seen_at": "2026-11-23T22:57:20.718448",
-      "last_seen_at": "2026-12-20T19:16:59.129123"
+      "last_seen_at": "2026-12-21T19:17:05.626628"
     },
     {
       "id": 1166328,
@@ -4568,7 +4391,7 @@
       ],
       "posted_at": "2026-11-23T14:13:33",
       "first_seen_at": "2026-11-23T22:53:58.540819",
-      "last_seen_at": "2026-12-20T21:57:05.930065"
+      "last_seen_at": "2026-12-21T21:56:57.200264"
     },
     {
       "id": 1163672,
@@ -4627,7 +4450,7 @@
       ],
       "posted_at": "2026-11-23T03:35:45",
       "first_seen_at": "2026-11-23T19:03:47.825166",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1162658,
@@ -4674,276 +4497,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1163069,
-      "title": "行政经理（成都）",
-      "company": "劲牌有限公司",
-      "brand": "劲牌",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://jingpai.zhiye.com/campus/detail?jobAdId=6af4bd4f-f110-4b23-85bd-43c360c02be0",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销",
-        "行政管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统招本科及以上学历，行政管理、工商管理、市场营销、财务、中文等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "OA等办公系统"
-      ],
-      "posted_at": "2026-11-22T20:48:47",
-      "first_seen_at": "2026-11-22T23:36:22.053611",
-      "last_seen_at": "2026-12-20T21:48:41.223633"
-    },
-    {
-      "id": 1163071,
-      "title": "行政经理（贵阳）",
-      "company": "劲牌有限公司",
-      "brand": "劲牌",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://jingpai.zhiye.com/campus/detail?jobAdId=4ea30236-3ff2-487c-a449-81fc81e5628c",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销",
-        "行政管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "行政管理、工商管理、市场营销、财务、中文等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "OA等办公系统"
-      ],
-      "posted_at": "2026-11-22T20:39:09",
-      "first_seen_at": "2026-11-22T23:36:22.053611",
-      "last_seen_at": "2026-12-20T21:48:41.223633"
-    },
-    {
-      "id": 1163072,
-      "title": "行政经理（长沙）",
-      "company": "劲牌有限公司",
-      "brand": "劲牌",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://jingpai.zhiye.com/campus/detail?jobAdId=aff5f7df-4358-45e4-bdf3-99a333826260",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销",
-        "行政管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "行政管理、工商管理、市场营销、财务、中文等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "OA等办公系统"
-      ],
-      "posted_at": "2026-11-22T20:36:38",
-      "first_seen_at": "2026-11-22T23:36:22.053611",
-      "last_seen_at": "2026-12-20T21:48:41.223633"
-    },
-    {
-      "id": 1163073,
-      "title": "行政经理（太原）",
-      "company": "劲牌有限公司",
-      "brand": "劲牌",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://jingpai.zhiye.com/campus/detail?jobAdId=e62c351d-2c3f-4be8-b4f9-09ff7646d693",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销",
-        "行政管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "行政管理、工商管理、市场营销、财务、中文等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件及OA等办公系统"
-      ],
-      "posted_at": "2026-11-22T20:34:22",
-      "first_seen_at": "2026-11-22T23:36:22.053611",
-      "last_seen_at": "2026-12-20T21:48:41.223633"
-    },
-    {
-      "id": 1163074,
-      "title": "行政经理（北京）",
-      "company": "劲牌有限公司",
-      "brand": "劲牌",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://jingpai.zhiye.com/campus/detail?jobAdId=b30ba2e9-71c4-40ed-bb96-474455799193",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销",
-        "行政管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统招本科及以上学历，行政管理、工商管理、市场营销、财务、中文等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "OA等办公系统"
-      ],
-      "posted_at": "2026-11-22T20:27:41",
-      "first_seen_at": "2026-11-22T23:36:22.053611",
-      "last_seen_at": "2026-12-20T21:48:41.223633"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
