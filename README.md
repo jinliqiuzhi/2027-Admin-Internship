@@ -1,8 +1,8 @@
 # 2027 行政实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的行政方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **84** 个，每天自动更新。
+最近 30 天企业官网新发布的行政方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **73** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>84</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_internship">锦鲤求职 · 行政实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>73</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_internship">锦鲤求职 · 行政实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_internship">
@@ -30,15 +30,15 @@
 
 ## 目录
 
-- [行政专员/助理](#行政专员助理)（51）
-- [文员](#文员)（13）
-- [企业党建](#企业党建)（5）
+- [行政专员/助理](#行政专员助理)（40）
+- [文员](#文员)（15）
+- [档案管理](#档案管理)（3）
 - [项目专员/助理](#项目专员助理)（3）
-- [档案管理](#档案管理)（2）
+- [企业党建](#企业党建)（3）
 - [经理助理](#经理助理)（2）
 - [后勤](#后勤)（1）
 - [前台](#前台)（1）
-- [其他](#其他)（6）
+- [其他](#其他)（5）
 
 ## 行政专员/助理
 
@@ -51,7 +51,6 @@
 | **网易** | **[行政实习生](https://jinliqiuzhi.com/jobs/1216378.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 杭州 | 2026-12-18 | — |
 | **浙江泰隆商业银行** | **[综合岗实习生(J12955)](https://jinliqiuzhi.com/jobs/1213515.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 苏州 | 2026-12-17 | — |
 | **世界旅游城市联合会** | **[行政实习岗](https://jinliqiuzhi.com/jobs/1212156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-16 | — |
-| **作业帮** | **[业务支持实习生（D111847）](https://jinliqiuzhi.com/jobs/1212612.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-16 | — |
 | **中科创达** | **[智能汽车-kanzi运营实习生](https://jinliqiuzhi.com/jobs/1211556.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-16 | — |
 | **小红书** | **[行政实习生（武汉）](https://jinliqiuzhi.com/jobs/1211695.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 武汉 | 2026-12-16 | — |
 | **聚宽投资** | **[综合事务实习生](https://jinliqiuzhi.com/jobs/1209587.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 深圳 | 2026-12-15 | — |
@@ -78,28 +77,20 @@
 | ↳ | **[行政实习生](https://jinliqiuzhi.com/jobs/1192114.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 南京 | 2026-12-04 | — |
 | **大家财产保险有限责任公司江苏分公司** | **[实习生(J14961)](https://jinliqiuzhi.com/jobs/1187272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-03 | — |
 | **小米** | **[行政专员实习生](https://jinliqiuzhi.com/jobs/1185655.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-03 | — |
-| **Philips** | **[IGTS(图像引导治疗系统) R&D Intern/Apprentice](https://jinliqiuzhi.com/jobs/1187066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 苏州 | 2026-12-02 | — |
+| **Philips** | **[IGTS R&D Intern/Apprentice](https://jinliqiuzhi.com/jobs/1187066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 苏州 | 2026-12-02 | — |
 | **药明康德** | **[项目助理实习生（业务平台）(J25555)](https://jinliqiuzhi.com/jobs/1191567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-01 | — |
 | **顾家家居** | **[综合管理实习生（KM）](https://jinliqiuzhi.com/jobs/1183265.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 杭州 | 2026-11-30 | — |
 | **SGS中国** | **[职能助理实习生](https://jinliqiuzhi.com/jobs/1178234.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-27 | — |
 | **国投智能信息科技** | **[综合办公实习生](https://jinliqiuzhi.com/jobs/1172677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 厦门 | 2026-11-25 | — |
 | ↳ | **[综合办公实习生](https://jinliqiuzhi.com/jobs/1172249.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 厦门 | 2026-11-25 | — |
 | **万豪** | **[房务部行政实习生](https://jinliqiuzhi.com/jobs/1170178.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-25 | — |
-| **大众汽车科技** | **[Hefei_Software Quality assurance intern_46008070](https://jinliqiuzhi.com/jobs/1165958.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 合肥 | 2026-11-24 | — |
-| ↳ | **[Hefei_产品优化岗实习生_46008021](https://jinliqiuzhi.com/jobs/1165959.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 合肥 | 2026-11-24 | — |
-| **达美乐中国** | **[工程部实习生202611](https://jinliqiuzhi.com/jobs/1166081.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| ↳ | **[工程部实习生202611](https://jinliqiuzhi.com/jobs/1166078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| **达势股份** | **[工程部实习生202611](https://jinliqiuzhi.com/jobs/1166075.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| **达美乐中国** | **[工程部实习生202611](https://jinliqiuzhi.com/jobs/1166072.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| ↳ | **[工程部实习生202611](https://jinliqiuzhi.com/jobs/1166069.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| **达势股份** | **[工程部实习生202611](https://jinliqiuzhi.com/jobs/1166049.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| **360** | **[销售实习生（北京）-5445(J12511)](https://jinliqiuzhi.com/jobs/1166344.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-11-24 | — |
-| **天府绛溪实验室** | **[运营支撑部-科研助理实习生](https://jinliqiuzhi.com/jobs/1166328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 成都 | 2026-11-23 | — |
 
 ## 文员
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **永业行** | **[市场中心实习生](https://jinliqiuzhi.com/jobs/1221393.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 武汉 | 2026-12-22 | — |
+| **上海凯士比泵** | **[数据处理实习生(J10983)](https://jinliqiuzhi.com/jobs/1221349.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 上海 | 2026-12-22 | — |
 | **JW Marriott Hotel Beijing Central** | **[人力资源部----实习生](https://jinliqiuzhi.com/jobs/1211909.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 北京 | 2026-12-16 | — |
 | **上海国际货币经纪** | **[综合部文秘实习生](https://jinliqiuzhi.com/jobs/1210400.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 上海 | 2026-12-15 | — |
 | **杭州市人才市场开发** | **[实习生—文档整理、系统测试等](https://jinliqiuzhi.com/jobs/1207932.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 杭州 | 2026-12-14 | — |
@@ -114,15 +105,13 @@
 | **北京航天世景信息技术** | **[实习生（销售）](https://jinliqiuzhi.com/jobs/1185971.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 北京 | 2026-12-01 | — |
 | **SGS中国** | **[消防科技服务部报告组实习生](https://jinliqiuzhi.com/jobs/1178282.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%96%87%E5%91%98)** | 湖州 | 2026-11-27 | — |
 
-## 企业党建
+## 档案管理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **中国国际医药卫生** | **[党务实习生](https://jinliqiuzhi.com/jobs/1206823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-12-14 | — |
-| ↳ | **[党务实习生](https://jinliqiuzhi.com/jobs/1206686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-12-14 | — |
-| **中国电建** | **[党群宣传](https://jinliqiuzhi.com/jobs/1193293.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 南昌 | 2026-12-04 | — |
-| **网易** | **[党务实习生](https://jinliqiuzhi.com/jobs/1163672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-11-23 | — |
-| **南昌市洪盾安保集团** | **[党务干事（见习）](https://jinliqiuzhi.com/jobs/1162658.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 南昌 | 2026-11-23 | — |
+| **中国原子能科学研究院** | **[人事档案管理岗(J31767)](https://jinliqiuzhi.com/jobs/1220795.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 北京 | 2026-12-22 | — |
+| **招商积余** | **[实习生（档案整理）(J31779)](https://jinliqiuzhi.com/jobs/1217156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 深圳 | 2026-12-20 | — |
+| **渤海财产保险** | **[总公司党委办公室实习生](https://jinliqiuzhi.com/jobs/1166758.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 天津 | 2026-11-24 | — |
 
 ## 项目专员/助理
 
@@ -132,12 +121,13 @@
 | **雄安人才服务** | **[科研助理（实习生）（代招）](https://jinliqiuzhi.com/jobs/1199521.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E9%A1%B9%E7%9B%AE%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-08 | — |
 | **美团** | **[政策合规实习](https://jinliqiuzhi.com/jobs/1197788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E9%A1%B9%E7%9B%AE%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 深圳 | 2026-12-08 | — |
 
-## 档案管理
+## 企业党建
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **招商积余** | **[实习生（档案整理）(J31779)](https://jinliqiuzhi.com/jobs/1217156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 深圳 | 2026-12-20 | — |
-| **渤海财产保险** | **[总公司党委办公室实习生](https://jinliqiuzhi.com/jobs/1166758.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 天津 | 2026-11-24 | — |
+| **中国国际医药卫生** | **[党务实习生](https://jinliqiuzhi.com/jobs/1206823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-12-14 | — |
+| ↳ | **[党务实习生](https://jinliqiuzhi.com/jobs/1206686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-12-14 | — |
+| **中国电建** | **[党群宣传](https://jinliqiuzhi.com/jobs/1193293.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 南昌 | 2026-12-04 | — |
 
 ## 经理助理
 
@@ -166,7 +156,6 @@
 | **HITACHI ENERGY CHONGQING TRANSFORMER COMPANY LTD.** | **[IKC trainee](https://jinliqiuzhi.com/jobs/1216590.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 重庆 | 2026-12-19 | — |
 | **晶科集团** | **[综合专员](https://jinliqiuzhi.com/jobs/1211662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 西宁 | 2026-12-16 | — |
 | **中兴通讯** | **[200303-物业拓展部-行政管理经理（实习生）-上海](https://jinliqiuzhi.com/jobs/1197734.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 上海 | 2026-12-08 | — |
-| **阳光保险** | **[综合管理部实习生岗(J22579)](https://jinliqiuzhi.com/jobs/1194295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 洛阳 | 2026-12-07 | — |
 | **华润** | **[【华创建投】办公室/人力部实习生](https://jinliqiuzhi.com/jobs/1186334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 香港 | 2026-12-03 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
