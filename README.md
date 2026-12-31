@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的行政方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **78** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -44,6 +44,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **分期乐** | **[行政实习生](https://jinliqiuzhi.com/jobs/1232029.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-30 | — |
+| **复星财富** | **[星财富-业务拓展实习生（可转渠道方向）](https://jinliqiuzhi.com/jobs/1231713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-30 | — |
 | **中国太平** | **[岑溪支公司-实习生](https://jinliqiuzhi.com/jobs/1230129.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 梧州 | 2026-12-29 | — |
 | **科大讯飞** | **[日常实习生-助理行政专员](https://jinliqiuzhi.com/jobs/1230749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 三亚 | 2026-12-29 | — |
 | **米其林** | **[HR& Admin Intern](https://jinliqiuzhi.com/jobs/1230859.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-29 | — |
@@ -87,8 +89,6 @@
 | ↳ | **[行政实习生](https://jinliqiuzhi.com/jobs/1192114.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 南京 | 2026-12-04 | — |
 | **大家财产保险有限责任公司江苏分公司** | **[实习生(J14961)](https://jinliqiuzhi.com/jobs/1187272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-03 | — |
 | **小米** | **[行政专员实习生](https://jinliqiuzhi.com/jobs/1185655.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-03 | — |
-| **Philips** | **[IGTS R&D Intern/Apprentice](https://jinliqiuzhi.com/jobs/1187066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 苏州 | 2026-12-02 | — |
-| **药明康德** | **[项目助理实习生（业务平台）(J25555)](https://jinliqiuzhi.com/jobs/1191567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-01 | — |
 
 ## 文员
 
