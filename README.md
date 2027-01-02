@@ -1,8 +1,8 @@
 # 2027 行政实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的行政方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **74** 个，每天自动更新。
+最近 30 天企业官网新发布的行政方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **69** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>74</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_internship">锦鲤求职 · 行政实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>69</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_internship">锦鲤求职 · 行政实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_internship">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [行政专员/助理](#行政专员助理)（46）
+- [行政专员/助理](#行政专员助理)（42）
 - [文员](#文员)（11）
 - [企业党建](#企业党建)（3）
 - [项目专员/助理](#项目专员助理)（3）
@@ -38,7 +38,7 @@
 - [前台](#前台)（2）
 - [后勤](#后勤)（1）
 - [经理助理](#经理助理)（1）
-- [其他](#其他)（5）
+- [其他](#其他)（4）
 
 ## 行政专员/助理
 
@@ -86,10 +86,6 @@
 | **哔哩哔哩** | **[综合运营实习生](https://jinliqiuzhi.com/jobs/1195453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-07 | — |
 | **梅赛德斯-奔驰** | **[Intern_Executive Office&Event Spt/高管办&活动统筹实习生](https://jinliqiuzhi.com/jobs/1194107.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-06 | — |
 | **极飞科技** | **[行政运营助理（实习）(J11611)](https://jinliqiuzhi.com/jobs/1191771.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 广州 | 2026-12-04 | — |
-| **国药控股江苏** | **[行政实习生](https://jinliqiuzhi.com/jobs/1192155.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 南京 | 2026-12-04 | — |
-| ↳ | **[行政实习生](https://jinliqiuzhi.com/jobs/1192114.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 南京 | 2026-12-04 | — |
-| **大家财产保险有限责任公司江苏分公司** | **[实习生(J14961)](https://jinliqiuzhi.com/jobs/1187272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-03 | — |
-| **小米** | **[行政专员实习生](https://jinliqiuzhi.com/jobs/1185655.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-03 | — |
 
 ## 文员
 
@@ -157,7 +153,6 @@
 | **HITACHI ENERGY CHONGQING TRANSFORMER COMPANY LTD.** | **[IKC trainee](https://jinliqiuzhi.com/jobs/1216590.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 重庆 | 2026-12-19 | — |
 | **晶科集团** | **[综合专员](https://jinliqiuzhi.com/jobs/1211662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 西宁 | 2026-12-16 | — |
 | **中兴通讯** | **[200303-物业拓展部-行政管理经理（实习生）-上海](https://jinliqiuzhi.com/jobs/1197734.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 上海 | 2026-12-08 | — |
-| **华润** | **[【华创建投】办公室/人力部实习生](https://jinliqiuzhi.com/jobs/1186334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_internship&utm_content=other)** | 香港 | 2026-12-03 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
